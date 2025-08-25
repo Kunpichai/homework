@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <style>
+            form{
+                border: 2px solid black ;
+                padding: 12px;
+                padding-left: 24px;
+                width: 500px;
+                border-radius: 8px;
+            }
+            input , select{
+                width: 80%;
+            }
+            textarea {
+                width: 80%;
+            }
+            .input-cl , .input-se{
+                width: 10%;
+                margin-right: auto;
+                
+            }   
+        </style>
+        <title> contact me </title>
+    </head>
+    <body>
+        <a href="./index.html"> Home </a> |
+        <a href="./education.html"> Education </a> |
+        <a href="./work.html"> Work Experience </a> |
+        <a href="./contact.html"> Contact Me </a> 
+        <hr>
+        <h1> Contact Me </h1>
+
+        <form action="./index.html">
+            <h4>Enter your info </h4>
+            <div>
+            <label for="name">Your Name</label> <br>
+            <input type="text" id="name"> <br>
+            </div> <br>
+            <div>
+            <label for="email">Your E-mail</label> <br>
+            <input type="text" id="email"> <br>
+            </div> <br>
+            <div>
+                <label for="gender">Gender</label> <br>
+                <select>
+                    <option disabled selected>Please select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div> <br>
+            <div>
+                <label for="msg">Message : </label> <br>
+                <textarea name="msg" rows="10"></textarea>
+            </div> <br>
+            
+            <!-- <div class="input-cl">
+                <input type="reset" value="clear">
+            </div> <br>
+            <div class="input-se">
+                <input type="submit" value="Send">
+            </div> -->
+            <input class="input-cl" type="reset" value="clear">
+            <input class="input-se" type="submit" value="Send">
+           </form>
+    </body>
+</html>
